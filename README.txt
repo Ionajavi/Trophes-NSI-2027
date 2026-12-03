@@ -8,7 +8,7 @@ En quoi répond-il aux critères d’originalité ou d’utilité des Trophées 
 👥 L’Équipe
 Achim Ionatan (@Ionajavi) : Chef de projet, gestion de la documentation
 Moreau Mathias (@mathiasmoreau2410-hub) : Responsable Interface Graphique & Assets
-Andrianaivo Aleksy (@asxwl) : Responsable [ex: Gestion des données & Documentation]
+Andrianaivo AleksyAAA (@asxwl) : Responsable [ex: Gestion des données & Documentation]
 🛠️ Aspects Techniques (Spécificités NSI)
 Cette section est cruciale pour le jury. Expliquez comment vous avez utilisé le programme de NSI :
 
