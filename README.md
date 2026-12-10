@@ -1,9 +1,10 @@
 🚀 Kinevisio
 📝 Description
-Une description claire et concise (5-10 lignes) de votre projet.
 
 Quel est l’objectif ?
+En bref : Un kiné mais sur son PC
 Pourquoi avez-vous choisi ce sujet ?
+Thème de l'année : Santé
 En quoi répond-il aux critères d’originalité ou d’utilité des Trophées NSI ?
 👥 L’Équipe
 Achim Ionatan (@Ionajavi) : Chef de projet, gestion de la documentation
