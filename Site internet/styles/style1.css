@@ -1,0 +1,20 @@
+body { 
+width: 800px; 
+background: rgb(0, 0, 0);
+font-family : arial, verdana, sans-serif ;
+margin: auto; color: white; 
+}
+nav ul { display : flex; /* Transformation en flexbox */ 
+padding :40px; /* Marges internes (voir à la fin du document)*/
+justify-content: center; /* Répartition de l'espace autour des éléments */ 
+list-style-type : none ; /* Suppression des puces */ 
+} 
+nav li { display : table-cell ;/* Création de cellules horizontales */
+width:200px; /* largeur d'une cellule*/ 
+padding:10px;/* Espacement supplémentaire à l'intérieur d'une cellule*/ 
+}
+nav a { 
+color: red; 
+}
+conteneur { display:grid; grid-template-columns: repeat(3, 1fr); grid-gap: 5px; grid-auto-rows: minmax(100px, auto); }
+.first{ grid-column: 1 / 2; grid-row: 1; background-color: #990011;} .second{ grid-column: 2 / 3;grid-row: 1; background-color: green;} .third{ grid-column: 3 / 4; grid-row: 1; background-color: green;} .firstDown{ grid-column: 2 / 4; grid-row: 2 ; background-color: blue;}
